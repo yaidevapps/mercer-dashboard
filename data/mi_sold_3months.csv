@@ -1,0 +1,10 @@
+id,address,latitude,longitude,sub_market,sale_date,price,sqft,beds,baths,lot_size,year_built,days_on_market,price_per_sf,condition_grade,effective_age,redfin_url,image
+1,4712 90th Ave SE,47.5614796,-122.2185816,Mercerwood,August-18-2025,2110000,2250,4,2.5,9525,1966,39,938,10,15,url,img
+2,7405 78th Ave SE,47.5364043,-122.2354925,South End,October-21-2025,2695000,3590,5,3.5,12371,1967,0,751,9,48,url,img
+3,5340 W Mercer Way,47.5536433,-122.2289156,Groveland,October-16-2025,2928000,4470,5,4.5,22365,1978,0,655,10,10,url,img
+5,2404 64th Ave SE,47.5889295,-122.2487573,First Hill,September-12-2025,2200000,2360,4,3,9600,1973,21,932,11,5,url,img
+7,3029 70th Ave SE,47.5830215,-122.2454835,Town Center,October-30-2025,2630000,2740,3,2.5,6000,1957,37,960,10,20,url,img
+9,6739 82nd Ave SE,47.5423392,-122.2296829,Parkwood,September-11-2025,3000000,3988,4,4,16975,1969,30,752,9,46,url,img
+19,9101 SE 57th St,47.5516158,-122.217269,Madrona Crest,October-9-2025,2375000,2528,4,2.5,9990,1967,0,939,10,25,url,img
+21,4741 Fernridge Ln,47.5611595,-122.2154399,Mercerwood,September-22-2025,2200000,4047,5,4,15624,1988,0,544,8,37,url,img
+18,8380 SE 43rd St,47.5696137,-122.2278572,Groveland,September-12-2025,2770000,4200,5,4.5,13933,2003,0,660,10,10,url,img

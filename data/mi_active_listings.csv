@@ -1,0 +1,6 @@
+id,address,latitude,longitude,sub_market,price,sqft,beds,baths,lot_size,year_built,days_on_market,price_per_sqft,redfin_url,image
+1,3208 89th Pl SE,47.5831611,-122.2192375,East Seattle,2798000,3310,5,5,7200,2018,65,845,https://www.redfin.com,img
+2,4332 W Mercer Way,47.5680705,-122.2281316,Groveland / Tarywood,2100000,2700,5,2,19485,1952,66,778,https://www.redfin.com,img
+3,6418 E Mercer Way,47.5451782,-122.2104918,Mercerwood,2349000,2690,4,3.5,17625,1963,102,873,https://www.redfin.com,img
+4,3706 84th Ave SE,47.5767813,-122.2265867,First Hill / Mercerdale,2050000,2720,4,2,13200,1950,157,754,https://www.redfin.com,img
+5,6423 E Mercer Way,47.5451234,-122.2129386,Mercerwood,2474500,3850,4,3.5,35522,1968,165,643,https://www.redfin.com,img
